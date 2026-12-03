@@ -1,8 +1,0 @@
-El proyecto consiste en resolver los mayores problemas de organizacion
-de los barberos:
-1. sus citas,
-2. sus tiempos de corte,
-3. su manejo de clientes recurrentes.
-4. mantenimiento de herramientas.
-5. manejo y control de su entrada y salida de efectivo x hora
-dia, semana, mes, año.
